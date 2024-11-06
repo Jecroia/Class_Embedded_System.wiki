@@ -5,3 +5,5 @@
 * [3주차 내용정리](https://github.com/Jecroia/Class_Embedded_System/wiki/%EC%9B%B9%EA%B8%B0%EB%B0%98-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-3%EC%A3%BC%EC%B0%A8-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
 * [4주차 내용정리](https://github.com/Jecroia/Class_Embedded_System/wiki/%EC%9B%B9%EA%B8%B0%EB%B0%98-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-4%EC%A3%BC%EC%B0%A8-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
 * [6주차 내용정리](https://github.com/Jecroia/Class_Embedded_System/wiki/%EC%9B%B9%EA%B8%B0%EB%B0%98-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-6%EC%A3%BC%EC%B0%A8-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
+* [7-8주차 내용정리](https://github.com/Jecroia/Class_Embedded_System/wiki/%EC%9B%B9%EA%B8%B0%EB%B0%98-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-7%E2%80%908%EC%A3%BC%EC%B0%A8-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
+* [9주차 내용정리](https://github.com/Jecroia/Class_Embedded_System/wiki/%EC%9B%B9%EA%B8%B0%EB%B0%98-%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-7%E2%80%908%EC%A3%BC%EC%B0%A8-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC)
